@@ -10,3 +10,8 @@ ETHUSDT | {'prediction': 'DOWN', 'confidence': 0.65} | {'action': 'DOWN', 'bet_s
 2026-04-24 18:25:19.404098 | ETHUSDT | {'prediction': 'DOWN', 'confidence': 0.7} | {'action': 'DOWN', 'bet_size': 0.4} | UP | {'correct': False, 'accuracy': 0.0}
 2026-04-24 18:26:05.885331 | BNB | {'prediction': 'UP', 'confidence': 0.5} | {'action': 'UP', 'bet_size': 0} | DOWN | {'correct': False, 'accuracy': 0.0}
 2026-04-24 18:26:58.327860 | XRP | {'prediction': 'UP', 'confidence': 0.5} | {'action': 'UP', 'bet_size': 0} | UP | {'correct': True, 'accuracy': 0.25}
+2026-04-24 20:20:21.409942 | XRP | {'prediction': 'UP', 'confidence': 0.5} | {'action': 'UP', 'bet_size': 0} | UP | {'correct': True, 'accuracy': 1.0}
+2026-04-24 20:40:49.727314 | BTCUSDT | {'prediction': 'UP', 'confidence': 0.7} | {'action': 'UP', 'bet_size': 0.4} | UP | {'correct': True, 'accuracy': 1.0}
+2026-04-24 20:41:23.742069 | ETHUSDT | {'prediction': 'UP', 'confidence': 0.7} | {'action': 'UP', 'bet_size': 0.4} | DOWN | {'correct': False, 'accuracy': 0.5}
+2026-04-24 20:44:18.184576 | BTCUSDT | {'prediction': 'UP', 'confidence': 0.7} | {'action': 'UP', 'bet_size': 0.4} | UP | {'correct': True, 'accuracy': 1.0}
+2026-04-24 20:50:48.649191 | BTCUSDT | {'prediction': 'DOWN', 'confidence': 0.7} | {'action': 'DOWN', 'bet_size': 0.4} | DOWN | {'correct': True, 'accuracy': 1.0}

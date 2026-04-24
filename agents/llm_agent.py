@@ -1,15 +1,19 @@
+import os
 import requests
+from dotenv import load_dotenv
 
-API_KEY = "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"
+load_dotenv()
+
+API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 def explain_trade(pred, market):
     prompt = f"""
     Prediction: {pred}
     Market Probability: {market}
 
-    Explain briefly:
-    1. Why this prediction makes sense
-    2. If there is an arbitrage opportunity
+    Give a SHORT answer:
+    - why this prediction makes sense
+    - whether arbitrage exists
     """
 
     response = requests.post(
@@ -28,7 +32,6 @@ def explain_trade(pred, market):
 
     result = response.json()
 
-    # ✅ Handle errors safely
     if "choices" not in result:
         return f"LLM Error: {result}"
 
