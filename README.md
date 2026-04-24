@@ -111,3 +111,7 @@ The UI allows users to:
 ---
 
 ## 📈 Example Output
+Asset: BTCUSDT
+Prediction: UP (0.65)
+Market Probability: 0.55
+Decision: UP | Bet Size: 0.3
